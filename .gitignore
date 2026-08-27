@@ -1,0 +1,8 @@
+node_modules
+.env
+
+# SQLite database + WAL sidecars (recreated and seeded on first run)
+data/*.db
+data/*.db-*
+data/*.sqlite
+*.log
